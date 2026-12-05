@@ -1,0 +1,6 @@
+{
+  "name": "Apex Kart - Custom Course Racer",
+  "description": "High-octane singleplayer kart racer powered by the deterministic physics engine from sf-kart, featuring custom courses, drifting mechanics, mini-turbos, and ramps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
